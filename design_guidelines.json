@@ -1,0 +1,134 @@
+{
+  "theme": "Light",
+  "archetype": "Archetype 4 (Swiss & High-Contrast) + Deep Blue Corporate Variant",
+  "design_philosophy": "A top 1% modern corporate design that blends Swiss grid precision with the warmth and approachability of a global HR consultancy. Focus on deep trust blues, high contrast, immense breathing room (large paddings), and a 'Bento' grid structure for complex data. No generic templates—every section feels emotionally directed to build instant credibility.",
+  "colors": {
+    "primary": "#001F3F",
+    "secondary": "#0055FF",
+    "accent": "#002D74",
+    "background": "#FFFFFF",
+    "surface": "#F9FAFB",
+    "surface_alt": "#F3F4F6",
+    "text_main": "#0F172A",
+    "text_muted": "#475569",
+    "border": "#E5E7EB"
+  },
+  "typography": {
+    "heading_font": "Outfit, sans-serif",
+    "body_font": "Manrope, sans-serif",
+    "h1": "text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tighter text-slate-900 leading-tight",
+    "h2": "text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-slate-900",
+    "h3": "text-2xl sm:text-3xl font-semibold tracking-tight text-slate-900",
+    "body": "text-base sm:text-lg text-slate-600 leading-relaxed",
+    "labels": "text-xs font-bold uppercase tracking-[0.2em] text-slate-500"
+  },
+  "spacing_and_layout": {
+    "section_padding": "py-24 sm:py-32",
+    "container_padding": "px-6 sm:px-8 lg:px-12",
+    "grid_gap": "gap-8 lg:gap-12",
+    "bento_strategy": "Use asymmetric grid-cols-1 md:grid-cols-12 for visual interest. Mix tall (row-span-2) and wide (col-span-full) blocks. Never perfectly symmetric."
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#0055FF] hover:bg-[#003BCC] text-white rounded-none px-8 py-4 text-sm uppercase tracking-wider font-bold transition-all duration-300",
+      "outline": "border-2 border-slate-200 hover:border-slate-900 text-slate-900 rounded-none px-8 py-4 text-sm uppercase tracking-wider font-bold transition-all duration-300",
+      "dark": "bg-[#001F3F] hover:bg-black text-white rounded-none px-8 py-4 text-sm uppercase tracking-wider font-bold transition-all duration-300"
+    },
+    "cards": {
+      "style": "bg-white border border-slate-100 p-8 sm:p-12 transition-all duration-500 hover:shadow-2xl hover:shadow-[#0055FF]/5 hover:-translate-y-1"
+    },
+    "forms": {
+      "strategy": "Use Shadcn customized components. Inputs should have bg-slate-50, border-slate-200, focus:ring-[#0055FF], square corners (rounded-none), large text padding (p-4)."
+    },
+    "navigation": {
+      "header": "fixed top-0 w-full z-50 backdrop-blur-2xl bg-white/80 border-b border-slate-100 transition-all duration-300",
+      "footer": "bg-[#001F3F] text-slate-300 py-24 sm:py-32"
+    }
+  },
+  "pages": {
+    "home": {
+      "hero": "Hero Tagline: 'Connecting Global Talent with Global Opportunities'. Light gradient background overlay. Massive H1. Two CTAs ('Hire Talent', 'Join as Talent'). Trust badges below.",
+      "services": "Bento grid of 4 key services. Minimalist icons. High contrast text.",
+      "how_it_works": "4-step structural timeline. CRITICAL: Disclaimer about 'non-employer status' prominently displayed in a glassmorphic or distinct tinted panel.",
+      "testimonials": "Minimalist carousel. Very large typography for the quotes. High contrast author names.",
+      "stats": "Large typography numbers (e.g., '50+', '100%') in a crisp grid."
+    },
+    "about": {
+      "founder_story": "Split layout. Founder story (Mubashir Bashir Lone). Image on left, text on right. Large typography for mission/vision."
+    },
+    "for_companies": {
+      "layout": "Highlight benefits of independent contractors vs full-time (no payroll/PF). Focus on speed and talent quality. Use a sleek, tech-forward 'Why us' grid."
+    },
+    "for_talent": {
+      "layout": "Focus on global opportunities. Imagery of freelancers working remotely. Vibrant, inspiring mood."
+    },
+    "careers": {
+      "layout": "Clean, tabular list of available roles with 'Apply' buttons linking to mailto or a form."
+    },
+    "contact": {
+      "layout": "Grid split: Left side contact info & social links (LinkedIn, Instagram). Right side MongoDB integrated form (Name, Email, Company, Message)."
+    }
+  },
+  "media": {
+    "image_urls": [
+      {
+        "url": "https://images.unsplash.com/photo-1758691736975-9f7f643d178e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwxfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwYnVzaW5lc3MlMjB0ZWFtfGVufDB8fHx8MTc3NTIwNzEzM3ww&ixlib=rb-4.1.0&q=85",
+        "category": "team_about",
+        "description": "Diverse group of professionals standing together indoors. Use in About Us or For Companies section."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1758518731468-98e90ffd7430?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwyfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwYnVzaW5lc3MlMjB0ZWFtfGVufDB8fHx8MTc3NTIwNzEzM3ww&ixlib=rb-4.1.0&q=85",
+        "category": "services",
+        "description": "Four professionals in business attire stand together. Use for HR Consultancy."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1628763448616-5d81ad40b1fc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwxfHxmcmVlbGFuY2VyJTIwbGFwdG9wfGVufDB8fHx8MTc3NTIwNzE0Nnww&ixlib=rb-4.1.0&q=85",
+        "category": "for_talent",
+        "description": "Woman holding a mug, laptop setting. Use in For Talent section."
+      },
+      {
+        "url": "https://images.pexels.com/photos/9052803/pexels-photo-9052803.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "freelancer_hero",
+        "description": "Person using a laptop in a cozy setting. Use in For Talent or Hero."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1684610529682-553625a1ffed?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwyfHxnbG9iYWwlMjBuZXR3b3JrfGVufDB8fHx8MTc3NTIwNzE0Nnww&ixlib=rb-4.1.0&q=85",
+        "category": "global_network",
+        "description": "Abstract lines sphere. Use as background accent or in Global Stats section."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1769704552351-d5059b8bb6f9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTF8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGJsdWUlMjBncmFkaWVudHxlbnwwfHx8fDE3NzUyMDcxNDZ8MA&ixlib=rb-4.1.0&q=85",
+        "category": "hero_background",
+        "description": "Soft gradient of blue and purple hues. Use as subtle background under white."
+      }
+    ],
+    "logos": [
+      {
+        "type": "text",
+        "value": "CONNECT GLOBAL",
+        "style": "font-heading font-black tracking-tighter text-slate-900"
+      }
+    ]
+  },
+  "motion_and_interactions": {
+    "hover_states": "All cards should subtly lift (-translate-y-2) with a smooth shadow increase. Links should have an underline animation.",
+    "scroll_animations": "Use framer-motion for staggered fade-in-up (y: 20, opacity: 0) on grid items. Keep it professional and clean, no flashy or chaotic animations.",
+    "page_transitions": "Smooth fade transitions between routes."
+  },
+  "accessibility": {
+    "contrast": "Ensure all text on blue backgrounds is pure white. Text on light backgrounds must be deep slate.",
+    "focus_states": "Use focus:ring-2 focus:ring-[#0055FF] focus:outline-none for all inputs and buttons.",
+    "aria_labels": "All icons must have aria-hidden='true'. All form inputs must have associated labels.",
+    "testing": "All interactive elements MUST have a data-testid attribute in kebab-case (e.g. data-testid='hero-cta-button')."
+  },
+  "instructions_to_main_agent": [
+    "Use raw HTML and Tailwind for marketing pages (Home, About, Services) to build asymmetric, custom grids (Bento layouts) instead of relying entirely on standard Card components.",
+    "Use Shadcn UI primarily for the Contact form, Navigation Menu, and Accordions (FAQs). Customise Shadcn components to remove the 'Vercel-look' by applying rounded-none and using deep blue focus rings.",
+    "Ensure the layout is highly breathable. Apply 'py-24' or 'py-32' to sections.",
+    "The 'How It Works' section MUST explicitly include the disclaimer about non-employer status in a visually distinct panel.",
+    "For typography, import Outfit and Manrope from Google Fonts in your index.css or layout file.",
+    "For icons, install and use 'lucide-react'.",
+    "DO NOT use placeholder text for logos; rely strictly on the text 'CONNECT GLOBAL'.",
+    "Ensure 'data-testid' attributes are attached to all buttons, form inputs, links, and accordion triggers."
+  ]
+}
